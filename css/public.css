@@ -1,0 +1,16 @@
+/* Public questionnaire shell; survey.css owns the shared form design. */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; max-width: 1200px; padding-top: clamp(20px, 4vw, 40px); }
+.topbar-inner { max-width: 1200px; }
+.loading-card { text-align: center; color: var(--muted); }
+.load-error { border-left: 4px solid var(--bad); }
+.skip-link { position: fixed; z-index: 50; top: -100px; left: 12px; padding: 10px 14px; background: #fff; color: var(--brand); border: 2px solid var(--gold); border-radius: 6px; }
+.skip-link:focus { top: 10px; }
+.honeypot { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+footer.site .inner { max-width: 1200px; }
+@media (max-width: 640px) {
+  .topbar-inner { gap: 10px; padding: 10px 16px; }
+  .brand-text { padding-left: 10px; }
+  .brand-title { font-size: .94rem; }
+  main { padding: 18px 14px 44px; }
+}
